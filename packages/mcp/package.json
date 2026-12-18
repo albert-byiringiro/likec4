@@ -26,7 +26,7 @@
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "build": "wireit",
+    "build": "node init && wireit",
     "inspector": "wireit"
   },
   "wireit": {
